@@ -192,7 +192,7 @@
     </a>
     <div class="header-actions">
       <a href="tel:+79234850502" class="btn btn-outline">📞 +7 (923) 485-05-02</a>
-      <a href="https://whatsapp.com" target="_blank" class="btn btn-wa">💬 WhatsApp</a>
+      <a href="whatsapp://send?phone=79095099336" class="btn btn-wa">💬 WhatsApp</a>
     </div>
   </div>
 </header>
@@ -205,7 +205,7 @@
       <p>Работаем напрямую без прорабов, посредников и скрытых накруток. Помогаем с расчётом и закупкой материалов с отчётом по чекам. Фиксируем смету после бесплатного замера.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
         <a href="#calc" class="btn btn-primary">🧮 Рассчитать стоимость</a>
-        <a href="https://whatsapp.com" target="_blank" class="btn btn-wa">💬 Написать в WhatsApp</a>
+        <a href="whatsapp://send?phone=79095099336" class="btn btn-wa">💬 Написать в WhatsApp</a>
       </div>
     </div>
     <div class="hero-img-wrap">
@@ -373,7 +373,7 @@
       totalPrice.textContent = 'от ' + formattedSum + ' ₽';
 
       var msg = 'Здравствуйте! Рассчитали на сайте Мастерская ремонта: ' + currentName + ', площадь ' + area + ' м2 (ориентировочно от ' + formattedSum + ' руб). Подскажите по замеру?';
-      waCalcBtn.href = 'https://wa.me/' + '79095099336?text=' + encodeURIComponent(msg);
+      waCalcBtn.href = 'whatsapp://send?phone=79095099336&text='  + encodeURIComponent(msg);
     }
 
     for (var i = 0; i < typeButtons.length; i++) {
